@@ -48,3 +48,4 @@ minimumReleaseAgeExclude:
 # global/org .npmrc mirror. Scoped keys (e.g. '@my-org') can be added here.
 registries:
   default: https://registry.npmjs.org/
+trustLockfile: true
